@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Coches</h1>
+    <script>
+        class Ordenador{
+            constructor(procesador,grafica,ram,fuente,precio){
+                this.procesador=procesador;
+                this.grafica=grafica;
+                this.ram=ram;
+                this.fuente=fuente;
+                this.precio=precio;
+            }
+            describir2(){
+    alert("El precio del " + this.procesador + " " +this.grafica+ ""+this.ram+ ""+this.fuente+" cuesta: " +this.precio);
+}
+        }
+class Coche {
+constructor(marca,modelo,precio,matriculado){
+    this.marca=marca;
+    this.modelo=modelo;
+    this.precio=precio;
+    this.matriculado=matriculado;
+}
+describir(){
+    alert("El precio del " + this.marca + " " +this.modelo+ " cuesta: "+this.precio);
+}
+}
+        let coche1=new Coche("Renault", "Clio", 20000, true)
+        coche1.describir();
+        let coche3=new Coche("BMW", "M5 SPORT",70000, true )
+        coche3.describir();
+        let ordenador1=new Ordenador("I5", "NVIDIA 5060", "CORSAIR 32GB 6400 MHz" ,"MSI MAG 750W PLUS GOLD" ,1200)
+        ordenador1.describir2();
+         let ordenador2=new Ordenador("I9" , "NVIDIA 5090 TI 16 GB VRAM" , "CORSAIR 64GB 6400 MHz" , "MSI MAG 850W PLUS GOLD" , 3500)
+        ordenador2.describir2();
+    </script>
+
+
+
+</body>
+</html>
